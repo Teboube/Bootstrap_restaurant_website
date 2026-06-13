@@ -1,0 +1,18 @@
+    <div class="nav">
+      <div class="logo">
+        <img src="#.png" alt="logo">
+        <p>Chez<br>Maman<br>Esther</p>
+      </div>
+      <div class="menu">
+        <nav>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Avis</a></li>
+          <li><a href="#">Contact</a></li>
+      </nav>
+      </div>
+    </div>
+    <div class="contenu">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro<br> unde, eius quod, suscipit quas dolor ab dicta soluta iste, labore eum<br> recusandae sint totam quia fuga harum repellendus voluptate vel.</p>
+        <button class="Commander">Commandez</button>
+    </div>

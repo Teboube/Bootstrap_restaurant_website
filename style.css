@@ -1,0 +1,55 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.cc-navbar{
+    background-color: rgba(0, 0, 0, 0.55);
+    box-shadow: 1px 1px 3px rgba(255, 255, 255, 0.54);
+    z-index: 99;
+}
+.navbar-brand{
+    color: orangered;
+}
+.cc-navbar .nav-link{
+    border-bottom: 1px solid transparent;
+    transition: padding-bottom 0.4s ease-in-out, border-color 0.3s ease;
+}
+.cc-navbar .nav-link:hover{
+    padding-bottom: 20px;
+    border-bottom-color: orangered;
+}
+.banner,
+.order-form{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/wallpaper.webp) center center fixed no-repeat;
+    background-size: cover;
+    height: 800px;
+    width: 100%;
+}
+.order-form{
+    height: 500px;
+}
+.banner .banner-desc{
+    font-size: 48px;
+    font-weight: 400;
+}
+.cc-menu{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/background3.webp) center center fixed no-repeat;
+    height: 1200px;
+    background-size: cover;
+}
+.btn-order{
+    color: orangered;
+    border-color: orangered;
+    transition: 0.5s;
+}
+.btn-outline-info{
+    transition: 0.5s;
+}
+.btn-outline-info:hover{
+    color: #fff;
+    background-color: outline;
+}
+.btn-order:hover,
+.btn-order:active{
+    color: #fff;
+    background-color: orangered;
+}
